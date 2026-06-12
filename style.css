@@ -1,0 +1,16 @@
+html, body {
+background:pink;
+  padding: 0;
+}
+h1{color:black;
+ fonte-size:100px;
+fonte-family:armenian;
+  text:aling;
+}
+canvas {
+  display: block;
+}
+img{
+width:30%;  
+}
+img{width:40%}  
